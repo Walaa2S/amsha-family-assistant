@@ -1,0 +1,14 @@
+# بيانات العائلة والرموز لا تُرفع أبداً
+static*.json
+bot/bot.json
+family-backup.json
+family-backup-state.json
+*.sqlite*
+*.jpg
+*.xlsx
+*.log
+.env*
+tmp/
+node_modules/
+.n8n/
+credentials*.json

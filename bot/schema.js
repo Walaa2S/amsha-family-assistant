@@ -1,0 +1,3 @@
+// جداول n8n: الاسم والأعمدة (n8n يقبل أسماء أعمدة إنجليزية فقط)
+const S='string',N='number';
+module.exports={'نواقص البيت':{no:S,item:S,status:S,by:S,date:S},'أسعار المنتجات':{no:S,item:S,price:N,shop:S,date:S},'السيارات':{no:S,car:S,status:S,by:S,since:S,registration_ends:S,insurance_ends:S,last_oil:S,next_oil:S,km:N,last_wash:S,wash_type:S,wash_by:S},'سجل الغسيل':{no:S,car:S,type:S,by:S,date:S},'صيانة ومصاريف':{no:S,car:S,work:S,date:S,cost:N,km:N,note:S},'ضمانات الأجهزة':{no:S,device:S,shop:S,bought:S,ends:S,photos:N},'منبهات وتذكيرات':{no:S,name:S,type:S,time:S,daily:S},'مواعيد مهمة':{no:S,name:S,time:S},'مهام البيت':{no:S,task:S},'نقاط العائلة':{no:S,name:S,points:N}};
