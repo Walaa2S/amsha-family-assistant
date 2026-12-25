@@ -41,7 +41,7 @@ In every home, something always gets forgotten: the groceries, an appointment, a
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Telegram group] --> B[n8n trigger node]
     B --> C{Bot logic<br/>bot.js}
     C -->|button or known phrase| D[Update data]
