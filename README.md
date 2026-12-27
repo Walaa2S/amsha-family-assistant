@@ -52,7 +52,7 @@ flowchart TD
     G --> D
     D --> H[Reply in Telegram]
     D --> I[(n8n data)]
-    I --> J[Daily backup to Google Drive]
+    I --> J[Daily backup]
 ```
 
 A few decisions worth pointing out:
@@ -67,7 +67,6 @@ A few decisions worth pointing out:
 - She only answers chats on an allowlist and ignores everyone else.
 - In the group, only messages addressed to her are processed. Other family conversation is skipped.
 - Messages she needs the AI to understand are sent to Gemini, with the household data needed to answer. Photos are not sent.
-- The Telegram token and Gemini key live in n8n credentials, never in the code or the backups.
 
 **This repository contains no family data.** Names, cars, IDs and examples are made up, and it is a clean copy with its own history.
 
@@ -93,10 +92,10 @@ Written for Windows with Node.js 24 and n8n 2.x.
 7. In BotFather, turn off group privacy with `/setprivacy`, then add the bot to your group.
 
 <details>
-<summary>Optional: daily backup to Google Drive</summary>
+<summary>Optional: daily backup</summary>
 
-1. Install Google Drive for desktop.
-2. Copy `family-backup.example.json` to `family-backup.json` in the same `custom` folder and set your Drive path.
+1. Choose a private folder for the backups.
+2. Copy `family-backup.example.json` to `family-backup.json` in the same `custom` folder and set the folder path.
 3. Run `node backup/flow.js backup.json <telegram credential id>`, then import `backup.json`.
 
 </details>
